@@ -36,8 +36,8 @@ erDiagram
     FILAMENT_TYPE ||--|{ FILAMENT : "maps to"
 
 
-    PRINT_REQUEST ||--|| FILAMENT : "requests one"
+    PRINT_REQUEST ||--o| FILAMENT : "may request one"
     PRINT_REQUEST }|--|{ USER     : "has many"
-    PRINT_REQUEST ||--|| PRINTER  : "assigned to"
+    PRINT_REQUEST ||--o| PRINTER  : "assigned to"
 
 ```
